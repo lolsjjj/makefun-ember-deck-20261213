@@ -1,8 +1,8 @@
 # 🔥 Ember Deck — 48 Cards · 14 Foes · 45 Rooms · 3 Acts
 
 [![make.fun bounty](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
-[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/rank.svg/lolsjjj/makefun-ember-deck-20261213/)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
-[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/reward.svg/lolsjjj/makefun-ember-deck-20261213/)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/lolsjjj/makefun-ember-deck-20261213/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/lolsjjj/makefun-ember-deck-20261213/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 
 A complete, original **roguelike deckbuilder** that runs offline in a desktop
 browser from static files — no build step, no network, no libraries. Climb a
